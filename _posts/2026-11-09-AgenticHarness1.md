@@ -22,6 +22,9 @@ daunting now. But there are precursors like the **DeepSeek** harness.
 
 # Access the embedding model
 
+The code hown below accesses _nomic_embed_text_ the embedding model that *Ollama* pulled. The embeddings
+are a float vectors.
+
 {% highlight ocaml %}
 
 open Core
@@ -29,7 +32,7 @@ open Cohttp
 open Cohttp_eio
 open Yojson
 
-(* To construct JSON you can do something like the following *)
+
 let embed model_text model = `Assoc [ ("model", `String model);
                                       ( "input", `String model_text ) ]
 
